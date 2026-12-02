@@ -5,7 +5,7 @@
 version: 2.1
 orbs:
   python: circleci/python@4.0.1
-  shellcheck: circleci/shellcheck@3.4.0
+  shellcheck: circleci/shellcheck@3.5.1
 jobs:
   build-python:
     docker:
@@ -175,7 +175,7 @@ jobs:
   go-test:
     docker: # run the steps with Docker
       # CircleCI Go images available at: https://hub.docker.com/r/circleci/golang/
-      - image: cimg/go:1.27.3
+      - image: cimg/go:1.27.4
     # directory where steps are run. Path must conform to the Go Workspace requirements
     working_directory: ~/repo
     steps:
@@ -201,7 +201,7 @@ jobs:
   csv-lint:
     docker: # run the steps with Docker
       # CircleCI Go images available at: https://hub.docker.com/r/circleci/golang/
-      - image: cimg/go:1.27.3 #
+      - image: cimg/go:1.27.4 #
     # directory where steps are run. Path must conform to the Go Workspace requirements
     working_directory: ~/repo
     steps:
@@ -254,7 +254,7 @@ jobs:
 
   php:
     docker:
-      - image: cimg/php:8.5.12
+      - image: cimg/php:8.6.0
     working_directory: ~/repo
     steps:
       - checkout
