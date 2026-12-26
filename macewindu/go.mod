@@ -5,7 +5,7 @@ go 1.25.0
 toolchain go1.27.5
 
 require (
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/gocolly/colly/v2 v2.3.0
 	github.com/heroku/x v0.7.0
 )
